@@ -22,7 +22,7 @@ public class DAO {
 	private String user = "root";
 	
 	/** The password. */
-	private String password = "S/nC0mp$3r_8906";
+	private String password = "123456";
 
 	/**
 	 * Conectar.
@@ -210,3 +210,4 @@ public class DAO {
 	}
 
 }
+
